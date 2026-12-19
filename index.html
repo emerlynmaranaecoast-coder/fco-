@@ -3,7 +3,6 @@
 <head>
 <meta charset="utf-8">
 <title>Emerlyn T. Maraña | IT Student & Aspiring Web Developer</title>
-<meta name="claude:search" content="Personal digital portfolio of Emerlyn T. Maraña, a BSIT student at Panpacific University in Urdaneta City who wants to become a web developer. Visitors read her introduction, education, skills, projects, certificates and contact details. Clean two-column layout with a profile card. Similar to a LinkedIn profile or Google Sites portfolio.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -19,9 +18,8 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "Public S
 h1,h2,h3{font-family:"Bricolage Grotesque","Public Sans",sans-serif;line-height:1.15;margin:0}
 .wrap{max-width:1040px;margin:0 auto;padding:28px 20px 56px;display:grid;grid-template-columns:300px 1fr;gap:28px;align-items:start}
 aside{position:sticky;top:20px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;text-align:center}
-.photo{width:168px;height:168px;margin:0 auto 16px;border-radius:50%;border:4px solid var(--hi);background:var(--bg);display:grid;place-items:center;overflow:hidden;cursor:pointer;font:700 44px "Bricolage Grotesque";color:var(--acc);position:relative}
-.photo img{width:100%;height:100%;object-fit:cover}
-.photo small{position:absolute;bottom:14px;font:500 11px "Public Sans";color:var(--mute)}
+.photo{width:168px;height:168px;margin:0 auto 16px;border-radius:50%;border:4px solid var(--hi);background:var(--bg);display:grid;place-items:center;overflow:hidden;font:700 44px "Bricolage Grotesque";color:var(--acc)}
+.photo img{width:100%;height:100%;object-fit:cover;object-position:center 15%}
 aside h1{font-size:26px}
 .role{color:var(--acc);font-weight:600;margin:6px 0 14px}
 .facts{list-style:none;margin:0 0 18px;padding:0;text-align:left;font-size:14.5px;color:var(--mute)}
@@ -29,7 +27,7 @@ aside h1{font-size:26px}
 .facts b{color:var(--ink);display:block;font-weight:600}
 .btn{display:block;background:var(--acc);color:var(--acc-ink);text-decoration:none;font-weight:600;padding:11px 14px;border-radius:10px;margin-top:8px}
 .btn.alt{background:transparent;color:var(--ink);border:1.5px solid var(--line)}
-a:focus-visible,.photo:focus-visible,.cert:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+a:focus-visible,.cert:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
 main section{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px 28px;margin-bottom:20px}
 h2{font-size:23px;margin-bottom:14px;padding-left:12px;border-left:5px solid var(--hi)}
 p{margin:0 0 10px;max-width:68ch}
@@ -42,10 +40,16 @@ p{margin:0 0 10px;max-width:68ch}
 .proj{border-top:1px solid var(--line);padding:16px 0 4px}
 .proj:first-of-type{border-top:0;padding-top:0}
 .proj h3{font-size:18px;margin-bottom:4px}
-.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
-.cert{aspect-ratio:4/3;border:2px dashed var(--line);border-radius:12px;display:grid;place-items:center;text-align:center;font-size:13.5px;color:var(--mute);cursor:pointer;overflow:hidden;padding:8px;background:var(--bg)}
-.cert img{width:100%;height:100%;object-fit:contain}
-.cc{margin:0}.zoom{all:unset;display:block;cursor:zoom-in;border:1px solid var(--line);border-radius:10px;overflow:hidden}.zoom:focus-visible{outline:3px solid var(--hi)}.zoom img{width:100%;display:block}.cc figcaption{font-size:14px;margin-top:8px;line-height:1.4}dialog{border:0;padding:0;max-width:92vw;background:transparent}dialog::backdrop{background:rgba(0,0,0,.7)}dialog img{max-width:92vw;max-height:88vh;border-radius:8px;display:block}.certs{grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.note{font-size:13.5px;color:var(--mute)}
+.certs{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.cc{margin:0}
+.zoom{all:unset;display:block;cursor:zoom-in;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.zoom:focus-visible{outline:3px solid var(--hi)}
+.zoom img{width:100%;display:block}
+.cc figcaption{font-size:14px;margin-top:8px;line-height:1.4}
+dialog{border:0;padding:0;max-width:92vw;background:transparent}
+dialog::backdrop{background:rgba(0,0,0,.7)}
+dialog img{max-width:92vw;max-height:88vh;border-radius:8px;display:block}
+.note{font-size:13.5px;color:var(--mute)}
 .links a{color:var(--acc);font-weight:600}
 @media(max-width:820px){.wrap{grid-template-columns:1fr}aside{position:static}}
 </style>
@@ -53,7 +57,7 @@ p{margin:0 0 10px;max-width:68ch}
 <body>
 <div class="wrap">
 <aside>
-  <div class="photo" id="photo" tabindex="0" role="button" aria-label="Profile photo">profile.jpg</div>
+  <div class="photo"><img alt="Emerlyn T. Maraña" src="profile.jpg"></div>
   <h1>Emerlyn T. Maraña</h1>
   <p class="role">Aspiring Web Developer</p>
   <ul class="facts">
@@ -119,12 +123,12 @@ p{margin:0 0 10px;max-width:68ch}
 <section id="certificates">
   <h2>Certificates and trainings</h2>
   <div class="certs">
-<figure class="cc"><button class="zoom" type="button" aria-label="Enlarge English for IT: Needs and Responsibilities"><img alt="Certificate: English for IT: Needs and Responsibilities" src="assets/certs/english-for-it.jpg"></button><figcaption><strong>English for IT: Needs and Responsibilities</strong><br><span class="note">Cisco Networking Academy with OpenEDG · Jun 3, 2026</span></figcaption></figure>
-<figure class="cc"><button class="zoom" type="button" aria-label="Enlarge IT Customer Support Basics"><img alt="Certificate: IT Customer Support Basics" src="assets/certs/it-customer-support-basics.jpg"></button><figcaption><strong>IT Customer Support Basics</strong><br><span class="note">Cisco Networking Academy · Jun 5, 2026</span></figcaption></figure>
-<figure class="cc"><button class="zoom" type="button" aria-label="Enlarge Introduction to Cyber Security"><img alt="Certificate: Introduction to Cyber Security" src="assets/certs/intro-cyber-security.jpg"></button><figcaption><strong>Introduction to Cyber Security</strong><br><span class="note">Certificate code 11145475 · Dec 16, 2026</span></figcaption></figure>
-<figure class="cc"><button class="zoom" type="button" aria-label="Enlarge Introduction to Foundations of Agile and Frameworks"><img alt="Certificate: Introduction to Foundations of Agile and Frameworks" src="assets/certs/agile-foundations.jpg"></button><figcaption><strong>Introduction to Foundations of Agile and Frameworks</strong><br><span class="note">Certificate code 11144638 · Dec 16, 2026</span></figcaption></figure>
-</div>
-<dialog id="dlg"><img id="big" alt=""></dialog>
+    <figure class="cc"><button class="zoom" type="button" aria-label="Enlarge English for IT: Needs and Responsibilities"><img alt="Certificate: English for IT: Needs and Responsibilities" src="english-for-it.jpg"></button><figcaption><strong>English for IT: Needs and Responsibilities</strong><br><span class="note">Cisco Networking Academy with OpenEDG · Jun 3, 2026</span></figcaption></figure>
+    <figure class="cc"><button class="zoom" type="button" aria-label="Enlarge IT Customer Support Basics"><img alt="Certificate: IT Customer Support Basics" src="it-customer-support-basics.jpg"></button><figcaption><strong>IT Customer Support Basics</strong><br><span class="note">Cisco Networking Academy · Jun 5, 2026</span></figcaption></figure>
+    <figure class="cc"><button class="zoom" type="button" aria-label="Enlarge Introduction to Cyber Security"><img alt="Certificate: Introduction to Cyber Security" src="intro-cyber-security.jpg"></button><figcaption><strong>Introduction to Cyber Security</strong><br><span class="note">Certificate code 11145475 · Dec 16, 2026</span></figcaption></figure>
+    <figure class="cc"><button class="zoom" type="button" aria-label="Enlarge Introduction to Foundations of Agile and Frameworks"><img alt="Certificate: Introduction to Foundations of Agile and Frameworks" src="agile-foundations.jpg"></button><figcaption><strong>Introduction to Foundations of Agile and Frameworks</strong><br><span class="note">Certificate code 11144638 · Dec 16, 2026</span></figcaption></figure>
+  </div>
+  <dialog id="dlg"><img id="big" alt=""></dialog>
 </section>
 
 <section id="experience">
@@ -140,11 +144,10 @@ p{margin:0 0 10px;max-width:68ch}
 </main>
 </div>
 <script>
-var ph=document.getElementById('photo');
-var t=new Image();t.onload=function(){ph.innerHTML='<img alt="Emerlyn T. Maraña" src="assets/profile.jpg">'};t.src='assets/profile.jpg';
-
 var dlg=document.getElementById('dlg'),big=document.getElementById('big');
-document.querySelectorAll('.zoom img').forEach(function(m){m.parentNode.addEventListener('click',function(){big.src=m.src;dlg.showModal()})});
+document.querySelectorAll('.zoom img').forEach(function(m){
+  m.parentNode.addEventListener('click',function(){big.src=m.src;dlg.showModal()})
+});
 dlg.addEventListener('click',function(){dlg.close()});
 </script>
 </body>
